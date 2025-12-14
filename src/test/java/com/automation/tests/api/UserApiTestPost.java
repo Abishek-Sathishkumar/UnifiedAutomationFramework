@@ -7,7 +7,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class UserApiTestPost {
-    @Test
+    @Test(groups = "api")
     public void createUserPostApiTest()
     {
         String requestBody = """

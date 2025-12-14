@@ -8,7 +8,7 @@ import java.sql.ResultSet;
 
 public class UserDbTest {
 
-    @Test
+    @Test(groups = "db")
     public void verifyUserExistenceInDB() throws Exception
     {
         String query = "SELECT name, email FROM users WHERE name='Abishek'";

@@ -9,7 +9,7 @@ import java.util.List;
 
 public class UserApiTest {
 
-    @Test
+    @Test(groups = "api")
     public void getUsersApiList(){
         //RestAssured.baseURI="https://reqres.in";
 

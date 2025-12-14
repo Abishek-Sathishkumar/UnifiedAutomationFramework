@@ -12,7 +12,7 @@ import org.testng.annotations.Test;
 
 public class AddToCartTest extends BaseTest {
 
-    @Test
+    @Test(groups = "ui")
     public void verifyAddToCart()
     {
         DriverFactory.getDriver().get(ConfigReader.get("url"));

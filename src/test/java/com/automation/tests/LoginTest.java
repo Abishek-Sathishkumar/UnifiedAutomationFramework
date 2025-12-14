@@ -9,7 +9,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class LoginTest extends BaseTest {
-    @Test
+    @Test(groups = "ui")
     public void verifyUserCanLogin()
     {
         //Open Application

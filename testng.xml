@@ -1,14 +1,28 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
-<suite name="AutomationSuite">
-    <listeners>
-        <listener class-name="com.automation.listeners.ExtentListeners"/>
-    </listeners>
-    <test name="All Tests">
-        <classes>
-            <class name="com.automation.tests.LoginTest"/>
-            <class name="com.automation.tests.SearchTest"/>
-            <class name="com.automation.tests.AddToCartTest"/>
+<suite name="CI Suite">
 
-        </classes>
+    <test name="API Tests Only">
+        <groups>
+            <run>
+                <include name="api"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.automation.tests.api"/>
+        </packages>
     </test>
+
 </suite>
+<!--<suite name="AutomationSuite">-->
+<!--    <listeners>-->
+<!--        <listener class-name="com.automation.listeners.ExtentListeners"/>-->
+<!--    </listeners>-->
+<!--    <test name="All Tests">-->
+<!--        <classes>-->
+<!--            <class name="com.automation.tests.LoginTest"/>-->
+<!--            <class name="com.automation.tests.SearchTest"/>-->
+<!--            <class name="com.automation.tests.AddToCartTest"/>-->
+
+<!--        </classes>-->
+<!--    </test>-->
+<!--</suite>-->

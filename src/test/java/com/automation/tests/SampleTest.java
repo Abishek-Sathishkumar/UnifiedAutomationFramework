@@ -6,7 +6,7 @@ import com.automation.utils.DriverFactory;
 import org.testng.annotations.Test;
 
 public class SampleTest extends BaseTest {
-    @Test
+    @Test(groups = "ui")
     public void openAPP()
     {
         String url= ConfigReader.get("url");
